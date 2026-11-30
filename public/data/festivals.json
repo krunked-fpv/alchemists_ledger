@@ -1,77 +1,76 @@
 {
   "schemaVersion": 1,
-  "isoYearWeek": "2026-W48",
-  "festivalName": "Hoarfrost Courier Relay",
-  "regime": "glacial_snap",
-  "loreNote": "Icicles fringe the brass eaves as frost-rimed post riders crowd the hearth for warming saffron tonics and comforting draughts. Cold ambient cauldrons demand resolute bellows work to hit peak extraction.",
+  "isoYearWeek": "2026-W49",
+  "festivalName": "Basalt Bastion Quenchers' Muster",
+  "regime": "dragon_siege",
+  "loreNote": "Ember-scarred standard-bearers knock on oak counters for heat-shields and blistering salves before the night sortie. Sulfur-rich minerals command wartime coin while caravans hug the tunnel roads.",
   "reagentElasticityModifiers": {
-    "amber_honey_resin": 1.45,
-    "cinnabar_sulfur_ash": 1.2,
-    "bismuth_vitriol_salt": 1.02,
-    "glacial_alum_shard": 0.66,
-    "chalk_pearl_lime": 0.89,
-    "verdigris_moss_sap": 1.07,
-    "saffron_hearth_pollen": 1.67,
-    "cobalt_lotus_nectar": 1.07,
-    "moonveil_lichen_dew": 0.84,
-    "rose_madder_distillate": 1.39,
-    "auric_mica_suspension": 1.03,
-    "starlight_aether_oil": 1.15
+    "amber_honey_resin": 1.25,
+    "cinnabar_sulfur_ash": 1.71,
+    "bismuth_vitriol_salt": 1.48,
+    "glacial_alum_shard": 1.4,
+    "chalk_pearl_lime": 1.23,
+    "verdigris_moss_sap": 1.22,
+    "saffron_hearth_pollen": 0.98,
+    "cobalt_lotus_nectar": 0.97,
+    "moonveil_lichen_dew": 1.33,
+    "rose_madder_distillate": 0.99,
+    "auric_mica_suspension": 0.82,
+    "starlight_aether_oil": 0.76
   },
   "envoyBiasWeights": {
-    "singed_warden": 0.68,
-    "guild_loupe_connoisseur": 1.11,
-    "rain_soaked_herbalist": 0.98,
-    "frostbitten_courier": 2.31,
-    "starfall_astronomer": 1.03,
-    "iron_miner_factor": 1.26,
-    "court_chirurgeon": 1.48,
-    "wandering_bard_peddler": 1.17
+    "singed_warden": 2.32,
+    "guild_loupe_connoisseur": 0.97,
+    "rain_soaked_herbalist": 0.78,
+    "frostbitten_courier": 0.67,
+    "starfall_astronomer": 0.56,
+    "iron_miner_factor": 1.51,
+    "court_chirurgeon": 1.78,
+    "wandering_bard_peddler": 0.71
   },
   "commissions": [
     {
-      "id": "comm-2026-w48-apprentice",
+      "id": "comm-2026-w49-apprentice",
       "tier": "apprentice",
-      "title": "Courier Hearth Draught",
-      "description": "Warm saffron hearth pollen with rose madder distillate past 48 C without scorching the vessel, preserving two crisp thermal strata.",
-      "requiredEffect": "hearth_tonic",
+      "title": "Watchfire Soothing Honey-Draft",
+      "description": "Float soothing rose madder distillate above amber honey resin in a crescent flask to ease smoke-rasped throats.",
+      "requiredEffect": "soothing_draught",
       "minLayers": 2,
-      "minLayerCrispness": 0.58,
-      "minPurity": 0.68,
+      "minLayerCrispness": 0.59,
+      "minPurity": 0.7,
       "rewardCrowns": 51,
-      "minPeakTempC": 48.0
+      "targetPh": [
+        4.8,
+        7.6
+      ]
     },
     {
-      "id": "comm-2026-w48-journeyman",
+      "id": "comm-2026-w49-journeyman",
       "tier": "journeyman",
-      "title": "Hearth-Ember Saffron Tonic",
-      "description": "Drive peak temperature above 64 C across three distinct specific-gravity horizons while keeping pH gentle for courier flasks.",
-      "requiredEffect": "hearth_tonic",
+      "title": "Vanguard Fire-Ward Suspension",
+      "description": "Hold cinnabar sulfur ash, bismuth vitriol, and saffron pollen in three crisp layers above 62 C for front-line shieldbearers.",
+      "requiredEffect": "fire_ward",
       "minLayers": 3,
       "minLayerCrispness": 0.74,
-      "minPurity": 0.79,
-      "rewardCrowns": 104,
-      "targetPh": [
-        5.5,
-        8.2
-      ],
-      "minPeakTempC": 64.0
+      "minPurity": 0.78,
+      "rewardCrowns": 106,
+      "minPeakTempC": 62.0
     },
     {
-      "id": "comm-2026-w48-grandmaster",
+      "id": "comm-2026-w49-grandmaster",
       "tier": "grandmaster",
-      "title": "Solstice Hearth-Core Reserve",
-      "description": "Marry four stratified layers past 70 C peak hearth temperature while preserving crisp viscosity horizons in a royal carafe.",
-      "requiredEffect": "hearth_tonic",
+      "title": "Siege-Prism Astral Deterrent",
+      "description": "Suspend cobalt lotus, moonveil dew, auric mica, and starlight oil above 52 C in a commanding war-council prism.",
+      "requiredEffect": "galaxy_elixir",
       "minLayers": 4,
-      "minLayerCrispness": 0.84,
-      "minPurity": 0.88,
-      "rewardCrowns": 203,
+      "minLayerCrispness": 0.85,
+      "minPurity": 0.89,
+      "rewardCrowns": 213,
       "targetPh": [
-        5.6,
-        8.2
+        6.2,
+        8.8
       ],
-      "minPeakTempC": 70.0
+      "minPeakTempC": 52.0
     }
   ]
 }
