@@ -1,76 +1,75 @@
 {
   "schemaVersion": 1,
-  "isoYearWeek": "2026-W49",
-  "festivalName": "Basalt Bastion Quenchers' Muster",
-  "regime": "dragon_siege",
-  "loreNote": "Ember-scarred standard-bearers knock on oak counters for heat-shields and blistering salves before the night sortie. Sulfur-rich minerals command wartime coin while caravans hug the tunnel roads.",
+  "isoYearWeek": "2026-W50",
+  "festivalName": "Meteor-Veil Collectors' Salon",
+  "regime": "starfall_conclave",
+  "loreNote": "Twin comet trails shimmer behind the skylight as loupe-toting patrons bid fiercely for suspended gold mica and indigo aether. Every stray fold or hazy meniscus draws immediate scrutiny.",
   "reagentElasticityModifiers": {
-    "amber_honey_resin": 1.25,
-    "cinnabar_sulfur_ash": 1.71,
-    "bismuth_vitriol_salt": 1.48,
-    "glacial_alum_shard": 1.4,
-    "chalk_pearl_lime": 1.23,
-    "verdigris_moss_sap": 1.22,
-    "saffron_hearth_pollen": 0.98,
-    "cobalt_lotus_nectar": 0.97,
-    "moonveil_lichen_dew": 1.33,
-    "rose_madder_distillate": 0.99,
-    "auric_mica_suspension": 0.82,
-    "starlight_aether_oil": 0.76
+    "amber_honey_resin": 1.04,
+    "cinnabar_sulfur_ash": 0.92,
+    "bismuth_vitriol_salt": 1.12,
+    "glacial_alum_shard": 1.05,
+    "chalk_pearl_lime": 0.94,
+    "verdigris_moss_sap": 0.86,
+    "saffron_hearth_pollen": 1.01,
+    "cobalt_lotus_nectar": 1.47,
+    "moonveil_lichen_dew": 1.49,
+    "rose_madder_distillate": 1.14,
+    "auric_mica_suspension": 1.58,
+    "starlight_aether_oil": 1.77
   },
   "envoyBiasWeights": {
-    "singed_warden": 2.32,
-    "guild_loupe_connoisseur": 0.97,
-    "rain_soaked_herbalist": 0.78,
-    "frostbitten_courier": 0.67,
-    "starfall_astronomer": 0.56,
-    "iron_miner_factor": 1.51,
-    "court_chirurgeon": 1.78,
-    "wandering_bard_peddler": 0.71
+    "singed_warden": 0.67,
+    "guild_loupe_connoisseur": 2.07,
+    "rain_soaked_herbalist": 0.95,
+    "frostbitten_courier": 0.85,
+    "starfall_astronomer": 2.43,
+    "iron_miner_factor": 0.85,
+    "court_chirurgeon": 0.98,
+    "wandering_bard_peddler": 1.11
   },
   "commissions": [
     {
-      "id": "comm-2026-w49-apprentice",
+      "id": "comm-2026-w50-apprentice",
       "tier": "apprentice",
-      "title": "Watchfire Soothing Honey-Draft",
-      "description": "Float soothing rose madder distillate above amber honey resin in a crescent flask to ease smoke-rasped throats.",
-      "requiredEffect": "soothing_draught",
+      "title": "Comet-Warmth Saffron Elixir",
+      "description": "Warm saffron hearth pollen below starlight aether oil past 46 C so roof astronomers stay steady in the night breeze.",
+      "requiredEffect": "hearth_tonic",
       "minLayers": 2,
       "minLayerCrispness": 0.59,
-      "minPurity": 0.7,
-      "rewardCrowns": 51,
+      "minPurity": 0.69,
+      "rewardCrowns": 53,
+      "minPeakTempC": 46.0
+    },
+    {
+      "id": "comm-2026-w50-journeyman",
+      "tier": "journeyman",
+      "title": "Meteor-Dust Cooling Unguent",
+      "description": "Combine ground glacial alum shard, verdigris moss sap, and moonveil lichen dew into three calm, clear strata.",
+      "requiredEffect": "burn_salve",
+      "minLayers": 3,
+      "minLayerCrispness": 0.74,
+      "minPurity": 0.79,
+      "rewardCrowns": 102,
       "targetPh": [
-        4.8,
-        7.6
+        5.8,
+        8.6
       ]
     },
     {
-      "id": "comm-2026-w49-journeyman",
-      "tier": "journeyman",
-      "title": "Vanguard Fire-Ward Suspension",
-      "description": "Hold cinnabar sulfur ash, bismuth vitriol, and saffron pollen in three crisp layers above 62 C for front-line shieldbearers.",
-      "requiredEffect": "fire_ward",
-      "minLayers": 3,
-      "minLayerCrispness": 0.74,
-      "minPurity": 0.78,
-      "rewardCrowns": 106,
-      "minPeakTempC": 62.0
-    },
-    {
-      "id": "comm-2026-w49-grandmaster",
+      "id": "comm-2026-w50-grandmaster",
       "tier": "grandmaster",
-      "title": "Siege-Prism Astral Deterrent",
-      "description": "Suspend cobalt lotus, moonveil dew, auric mica, and starlight oil above 52 C in a commanding war-council prism.",
+      "title": "Zenith Nebula Collector Crown",
+      "description": "Achieve four luminous strata of lotus nectar, lichen dew, auric mica, and starlight oil at peak purity for Guild exhibition.",
       "requiredEffect": "galaxy_elixir",
       "minLayers": 4,
-      "minLayerCrispness": 0.85,
-      "minPurity": 0.89,
-      "rewardCrowns": 213,
+      "minLayerCrispness": 0.86,
+      "minPurity": 0.9,
+      "rewardCrowns": 218,
       "targetPh": [
-        6.2,
-        8.8
-      ],
-      "minPeakTempC": 52.0
+        6.4,
+        9.0
+      ]
     }
   ]
 }
